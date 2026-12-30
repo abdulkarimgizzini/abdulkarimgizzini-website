@@ -141,6 +141,11 @@ redirect_from:
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11174398">Analysis of PAPR-Aware OFDM Waveforms for Integrated Sensing and Communication</a> is accepted at IEEE VTC-spring 2025.</span>
 </div>
 
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Academic Press">
+<span class="news-date">2025-01:</span>
+<span class="news-text">Published the book chapter <a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044329135700014X">XAI for Wireless Communications</a> in <em>Explainable AI for Communications and Networking</em> (Academic Press).</span>
+</div>
 
 
 Biography
