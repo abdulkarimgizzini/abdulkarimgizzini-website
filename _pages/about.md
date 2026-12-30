@@ -93,8 +93,8 @@ redirect_from:
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
-<span class="news-date">2026-06:</span>
-<span class="news-text">We released the <a href="https://doi.org/10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
+<span class="news-date">2026-05:</span>
+<span class="news-text">We released the <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
 </div>
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
