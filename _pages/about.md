@@ -167,7 +167,7 @@ redirect_from:
 </div>
 
 <div class="news-item">
-<img class="news-icon" src="{{ base_path }}/images/Cap.jpg" alt="Cap">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
 <span class="news-date">2023-12:</span>
 <span class="news-text">Joined <span class="news-highlight">SogetiLabs Research and Innovation (part of Capgemini)</span> as an R&D Project Manager.</span>
 </div>
