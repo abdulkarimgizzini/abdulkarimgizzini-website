@@ -82,28 +82,32 @@ redirect_from:
 
   
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
 <span class="news-text"><a href="LINK">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
 </div>
+
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text"><a href="LINK">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
 </div>
+
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="Dataverse">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text">We released the <a href="https://doi.org/10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
 </div>
+
 <div class="news-scroll">
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text">Served as Demo Co-Chair for <span class="news-highlight">IEEE ICMLCN 2026</span>.</span>
 </div>
+  
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/upec.png' | relative_url }}" alt="UPEC">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2025-09:</span>
 <span class="news-text">Joined <span class="news-highlight">UPEC – IUT de Créteil-Vitry</span> as an Associate Professor (Maître de Conférences).</span>
 </div>
