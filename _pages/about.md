@@ -12,26 +12,6 @@ redirect_from:
 .news-list {
   margin-bottom: 2rem;
 }
-.news-scroll {
-  max-height: 155px;
-  overflow-y: auto;
-  padding-right: 10px;
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid rgba(128, 128, 128, 0.4);
-  scrollbar-width: thin;
-  scrollbar-color: #888 transparent;
-}
-.news-scroll::-webkit-scrollbar {
-  width: 6px;
-}
-.news-scroll::-webkit-scrollbar-thumb {
-  background-color: #888;
-  border-radius: 3px;
-}
-.news-scroll::-webkit-scrollbar-track {
-  background: transparent;
-}
 .news-item {
   display: flex;
   align-items: flex-start;
@@ -79,38 +59,30 @@ redirect_from:
 <span class="news-date">2026-12:</span>
 <span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
-
-  
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
 <span class="news-text"><a href="LINK">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
 </div>
-
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text"><a href="LINK">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
 </div>
-
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text">We released the <a href="https://doi.org/10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
 </div>
-
-<div class="news-scroll">
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text">Served as Demo Co-Chair for <span class="news-highlight">IEEE ICMLCN 2026</span>.</span>
 </div>
-  
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2025-09:</span>
 <span class="news-text">Joined <span class="news-highlight">UPEC – IUT de Créteil-Vitry</span> as an Associate Professor (Maître de Conférences).</span>
-</div>
 </div>
 </div>
 
