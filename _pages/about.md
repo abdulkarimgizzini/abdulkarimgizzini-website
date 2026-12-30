@@ -59,16 +59,38 @@ redirect_from:
 <span class="news-date">2026-12:</span>
 <span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
+  
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
-<span class="news-text"><a href="LINK">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11811164">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2026-09:</span>
+<span class="news-text"><a href="https://arxiv.org/pdf/2607.01064">'Low-Complexity Sensing-Aware PAPR Reduction for AFDM-Based ISAC Systems</a> is accepted at IEEE ISAC 2026.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2026-09:</span>
+<span class="news-text"><a href="https://hal.science/hal-05573928/document">'Impact of PA Nonlinearities on AFDM Sensing: A Matched Filtering Perspective</a> is accepted at IEEE ISAC 2026.</span>
+</div>
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
-<span class="news-text"><a href="LINK">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11569994">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2026-06:</span>
+<span class="news-text"><a href="https://hal.science/hal-05690098/">An Explainable and Objective-Aware DRL Framework for MEC-Enabled Vehicular Networks</a> is accepted at IEEE PIMRC 2026.</span>
+</div>
+
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
@@ -79,6 +101,14 @@ redirect_from:
 <span class="news-date">2026-06:</span>
 <span class="news-text">Served as Demo Co-Chair for <span class="news-highlight">IEEE ICMLCN 2026</span>.</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2025-11:</span>
+<span class="news-text"><a href="https://arxiv.org/pdf/2511.20108">Explainable Deep Learning for Secrecy Energy-Efficiency Maximization in Ambient Backscatter Multi-User NOMA Systems</a> is accepted at IEEE MeditCom 2025.</span>
+</div>
+
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2025-09:</span>
