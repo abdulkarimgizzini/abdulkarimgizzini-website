@@ -131,13 +131,13 @@ redirect_from:
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
-<span class="news-date">2025-07:</span>
+<span class="news-date">2025-05:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">Secrecy Energy-Efficient Solution in Multi-User NOMA-Enabled Ambient Backscattering</a> is accepted at IEEE MeditCom 2025.</span>
 </div>
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
-<span class="news-date">2025-06:</span>
+<span class="news-date">2025-04:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11174398">Analysis of PAPR-Aware OFDM Waveforms for Integrated Sensing and Communication</a> is accepted at IEEE VTC-spring 2025.</span>
 </div>
 
@@ -146,6 +146,33 @@ redirect_from:
 <span class="news-date">2025-01:</span>
 <span class="news-text">Published the book chapter <a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044329135700014X">XAI for Wireless Communications</a> in <em>Explainable AI for Communications and Networking</em> (Academic Press).</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2024-10:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10849738">Secure Transmission in NOMA Systems: An Efficient Resource Allocation Strategy Using Deep Learning</a> is accepted at IEEE CSCN 2024.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2024-05:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10621232">GRACE: Gradient-based XAI Scheme for Channel Estimation in Wireless Communications</a> is accepted at IEEE MeditCom 2024.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2024-02:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10557931">Low Complexity Deep Learning Aided Channel Estimation Architecture for Vehicular Networks</a> is accepted at IEEE ISCAS 2024.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.jpg" alt="Cap">
+<span class="news-date">2023-12:</span>
+<span class="news-text">Joined <span class="news-highlight">SogetiLabs Research and Innovation (part of Capgemini)</span> as an R&D Project Manager.</span>
+</div>
+</div>
+
 
 
 Biography
