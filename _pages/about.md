@@ -171,7 +171,6 @@ redirect_from:
 <span class="news-date">2023-12:</span>
 <span class="news-text">Joined <span class="news-highlight">SogetiLabs Research and Innovation (part of Capgemini)</span> as an R&D Project Manager.</span>
 </div>
-</div>
 
 
 
