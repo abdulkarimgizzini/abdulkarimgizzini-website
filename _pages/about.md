@@ -74,22 +74,22 @@ redirect_from:
 
 <div class="news-list">
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
 <span class="news-date">2026-12:</span>
-<span class="news-text">Our special session <a href="LINK">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
+<span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
 <span class="news-date">2026-09:</span>
 <span class="news-text"><a href="LINK">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
 </div>
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
 <span class="news-date">2026-06:</span>
 <span class="news-text"><a href="LINK">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
 </div>
 <div class="news-item">
-<img class="news-icon" src="{{ '/images/dataverse.png' | relative_url }}" alt="Dataverse">
+<img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="Dataverse">
 <span class="news-date">2026-06:</span>
 <span class="news-text">We released the <a href="https://doi.org/10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
 </div>
