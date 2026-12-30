@@ -69,13 +69,13 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
-<span class="news-text"><a href="https://arxiv.org/pdf/2607.01064">'Low-Complexity Sensing-Aware PAPR Reduction for AFDM-Based ISAC Systems</a> is accepted at IEEE ISAC 2026.</span>
+<span class="news-text"><a href="https://arxiv.org/pdf/2607.01064">Low-Complexity Sensing-Aware PAPR Reduction for AFDM-Based ISAC Systems</a> is accepted at IEEE ISAC 2026.</span>
 </div>
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
-<span class="news-text"><a href="https://hal.science/hal-05573928/document">'Impact of PA Nonlinearities on AFDM Sensing: A Matched Filtering Perspective</a> is accepted at IEEE ISAC 2026.</span>
+<span class="news-text"><a href="https://hal.science/hal-05573928/document">Impact of PA Nonlinearities on AFDM Sensing: A Matched Filtering Perspective</a> is accepted at IEEE ISAC 2026.</span>
 </div>
 
 <div class="news-item">
