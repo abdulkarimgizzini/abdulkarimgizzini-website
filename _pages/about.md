@@ -63,7 +63,7 @@ redirect_from:
 }
 .news-text a,
 .news-highlight {
-  color: #7ed957 !important;
+  color: var(--global-link-color, #98c3d0) !important;
   font-weight: 700;
   text-decoration: none;
 }
