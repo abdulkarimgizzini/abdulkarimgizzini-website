@@ -119,7 +119,7 @@ redirect_from:
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/Capgemini.png" alt="UPEC">
-<span class="news-date">2025-11:</span>
+<span class="news-date">2025-08:</span>
 <span class="news-text"><a href="https://arxiv.org/pdf/2510.24414">A Quantitative Evaluation Framework for Explainable AI in Semantic Segmentation</a> is accepted at ISPRS Geospatial Conference 2025.</span>
 </div>
 
