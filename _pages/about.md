@@ -1,34 +1,135 @@
 ---
 permalink: /
-title: "Biography"
+title: "Updates"
 author_profile: true
 redirect_from: 
-  - /about/
-  - /about.html
+- /about/
+- /about.html
 ---
 
+<style>
+.news-list {
+  margin-bottom: 2rem;
+}
+.news-scroll {
+  max-height: 155px;
+  overflow-y: auto;
+  padding-right: 10px;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(128, 128, 128, 0.4);
+  scrollbar-width: thin;
+  scrollbar-color: #888 transparent;
+}
+.news-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.news-scroll::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 3px;
+}
+.news-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 0.65rem;
+  line-height: 1.45;
+  font-size: 0.92rem;
+}
+.news-item:last-child {
+  margin-bottom: 0;
+}
+.news-icon {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  object-fit: contain;
+  border-radius: 4px;
+  margin: 2px 0 0 0 !important;
+  text-align: center;
+  line-height: 22px;
+}
+.news-date,
+.news-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: inherit;
+}
+.news-date {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.news-text a,
+.news-highlight {
+  color: #7ed957 !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+.news-text a:hover {
+  text-decoration: underline;
+}
+</style>
+
+<div class="news-list">
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<span class="news-date">2026-12:</span>
+<span class="news-text">Our special session <a href="LINK">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
+</div>
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<span class="news-date">2026-09:</span>
+<span class="news-text"><a href="LINK">Entropy-Centric Explainable AI for Remote Sensing Image Segmentation</a> is accepted at IEEE ETECOM 2026.</span>
+</div>
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<span class="news-date">2026-06:</span>
+<span class="news-text"><a href="LINK">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
+</div>
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/dataverse.png' | relative_url }}" alt="Dataverse">
+<span class="news-date">2026-06:</span>
+<span class="news-text">We released the <a href="https://doi.org/10.7910/DVN/CSH0EA">TrustXQoE</a> dataset on Harvard Dataverse.</span>
+</div>
+<div class="news-scroll">
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/ieee.png' | relative_url }}" alt="IEEE">
+<span class="news-date">2026-06:</span>
+<span class="news-text">Served as Demo Co-Chair for <span class="news-highlight">IEEE ICMLCN 2026</span>.</span>
+</div>
+<div class="news-item">
+<img class="news-icon" src="{{ '/images/upec.png' | relative_url }}" alt="UPEC">
+<span class="news-date">2025-09:</span>
+<span class="news-text">Joined <span class="news-highlight">UPEC – IUT de Créteil-Vitry</span> as an Associate Professor (Maître de Conférences).</span>
+</div>
+</div>
+</div>
+
+Biography
+======
 <p style="text-align: justify;">
-Abdul Karim GIZZINI, Ph.D., is an Associate Professor at Université Paris-Est Créteil (UPEC), where he is a member of the Laboratoire Images, Signaux et Systèmes Intelligents (LISSI) within the TincNET team. His current research focuses on Explainable AI (XAI) for wireless communications and network optimization. Prior to his current role, he served as an R&D Project Manager at SogetiLabs Research and Innovation (part of Capgemini), developing AI-driven solutions for network automation and Quality of Service (QoS) optimization. He also held  research and teaching assistant positions (ATER, postdoctoral) at ENSEA (2022) and IMT Nord Europe (2023). Dr. Gizzini earned his Ph.D. in Telecommunications Engineering from CY Cergy Paris Université in 2021. During his doctoral studies, he was a visiting researcher at the Vodafone Chair Mobile Communications Systems at TU Dresden. He holds a Master’s and Bachelor’s degree in Computer and Communication Engineering from the IUL University in Lebanon in 2017 and 2015, with his Master’s thesis conducted in collaboration with the CNRS-L. Moreover, He maintains active research collaboration with  IMT Nord Europe - France, the CNRS - Lebanon, New York University Abu Dhabi (NYU) - UAE, the IIndraprastha Institute of Information Technology, IIT-Delhi - India, and the Technical University of Chemnitz - Germany. 
+Abdul Karim GIZZINI, Ph.D., is an Associate Professor at Université Paris-Est Créteil (UPEC), where he is a member of the Laboratoire Images, Signaux et Systèmes Intelligents (LISSI) within the TincNET team. His current research focuses on Explainable AI (XAI) for wireless communications and network optimization. Prior to his current role, he served as an R&D Project Manager at SogetiLabs Research and Innovation (part of Capgemini), developing AI-driven solutions for network automation and Quality of Service (QoS) optimization. He also held research and teaching assistant positions (ATER, postdoctoral) at ENSEA (2022) and IMT Nord Europe (2023). Dr. Gizzini earned his Ph.D. in Telecommunications Engineering from CY Cergy Paris Université in 2021. During his doctoral studies, he was a visiting researcher at the Vodafone Chair Mobile Communications Systems at TU Dresden. He holds a Master’s and Bachelor’s degree in Computer and Communication Engineering from the IUL University in Lebanon in 2017 and 2015, with his Master’s thesis conducted in collaboration with the CNRS-L. Moreover, he maintains active research collaboration with IMT Nord Europe - France, the CNRS - Lebanon, New York University Abu Dhabi (NYU) - UAE, the Indraprastha Institute of Information Technology, IIT-Delhi - India, and the Technical University of Chemnitz - Germany.
 </p>
 
 Research interests
 ======
-* Wireless Communications
-* Artificial Intelligence
-* Explainable AI
-* Signal and Image Processing
+- Wireless Communications
+- Artificial Intelligence
+- Explainable AI
+- Signal and Image Processing
 
 Work
 ======
-* Associate Professor [September 2025 - Now]  - IUT de Créteil-Vitry, UPEC - France
-* R&D Project Manager [December 2023 - August 2025] - SogetiLabs Research and Innovation (part of Capgemini) - France 
-* Postdoctoral Researcher [January 2023 - November 2023] - IMT Nord Europe - France
-* Research and Teaching Assistant [January 2022 - December 2022] - ETIS, UMR8051, CY Cergy Paris University, ENSEA, CNRS - France
-* Research assistant [December 2017 - December 2018] - GEOAI group, CNRS-L - Lebanon
+- Associate Professor [September 2025 - Now]  - IUT de Créteil-Vitry, UPEC - France
+- R&D Project Manager [December 2023 - August 2025] - SogetiLabs Research and Innovation (part of Capgemini) - France 
+- Postdoctoral Researcher [January 2023 - November 2023] - IMT Nord Europe - France
+- Research and Teaching Assistant [January 2022 - December 2022] - ETIS, UMR8051, CY Cergy Paris University, ENSEA, CNRS - France
+- Research assistant [December 2017 - December 2018] - GEOAI group, CNRS-L - Lebanon
 
 Education
 ======
-* PhD in wireless communications [January 2019 - December 2021] - ETIS, UMR8051, CY Cergy Paris University, ENSEA, CNRS - France
-* Master's degree in computer and communication engineering (ME)  [October 2015 - November 2017] - IUL University - Lebanon
-* Bachelor's degree in computer and communication engineering (BE) [October 2010 - July 2015] - IUL University - Lebanon
-
+- PhD in wireless communications [January 2019 - December 2021] - ETIS, UMR8051, CY Cergy Paris University, ENSEA, CNRS - France
+- Master's degree in computer and communication engineering (ME)  [October 2015 - November 2017] - IUL University - Lebanon
+- Bachelor's degree in computer and communication engineering (BE) [October 2010 - July 2015] - IUL University - Lebanon
