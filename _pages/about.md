@@ -75,10 +75,12 @@ redirect_from:
 
 <div class="news-list">
 <div class="news-item">
-<img class="news-icon" src="{{'{{ base_path }}/images/' | relative_url }}" alt="IEEE">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-12:</span>
 <span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
+
+  
 <div class="news-item">
 <img class="news-icon" src="{{ '/images/upec.jpg' | relative_url }}" alt="IEEE">
 <span class="news-date">2026-09:</span>
