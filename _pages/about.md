@@ -135,6 +135,11 @@ redirect_from:
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">Secrecy Energy-Efficient Solution in Multi-User NOMA-Enabled Ambient Backscattering</a> is accepted at IEEE MeditCom 2025.</span>
 </div>
 
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2025-06:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11174398">Analysis of PAPR-Aware OFDM Waveforms for Integrated Sensing and Communication</a> is accepted at IEEE VTC-spring 2025.</span>
+</div>
 
 
 
