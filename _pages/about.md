@@ -102,12 +102,6 @@ redirect_from:
 <span class="news-text">Served as Demo Co-Chair for <span class="news-highlight">IEEE ICMLCN 2026</span>.</span>
 </div>
 
-<div class="news-item">
-<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
-<span class="news-date">2025-11:</span>
-<span class="news-text"><a href="https://arxiv.org/pdf/2511.20108">Explainable Deep Learning for Secrecy Energy-Efficiency Maximization in Ambient Backscatter Multi-User NOMA Systems</a> is accepted at IEEE MeditCom 2025.</span>
-</div>
-
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
@@ -122,6 +116,25 @@ redirect_from:
 <span class="news-date">2025-08:</span>
 <span class="news-text"><a href="https://arxiv.org/pdf/2510.24414">A Quantitative Evaluation Framework for Explainable AI in Semantic Segmentation</a> is accepted at ISPRS Geospatial Conference 2025.</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2025-08:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11130519">Reconfigurable Deep Learning Augmented Channel Estimation for Vehicular Networks on System on Chip</a> is published in <em>IEEE Transactions on Consumer Electronics</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2025-08:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">Explainable AI for enhancing efficiency of DL-based channel estimation</a> is published in <em>IEEE Transactions on Machine Learning in Communications and Networking</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/Cap.png" alt="Cap">
+<span class="news-date">2025-07:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">Secrecy Energy-Efficient Solution in Multi-User NOMA-Enabled Ambient Backscattering</a> is accepted at IEEE MeditCom 2025.</span>
+</div>
+
 
 
 
