@@ -88,14 +88,14 @@ redirect_from:
 <div class="news-item is-news">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-12:</span>
-<span class="news-text">Served as an examiner for the Ph.D. thesis defense of <a href="LINKEDIN_URL">Dr. Rim SAYEGH</a> (<em>Adaptive and Trustworthy Computing Resource Orchestration in Vehicular Edge Computing</em>) at Paris-Saclay University (L2S Laboratory).</span>
+<span class="news-text">Served as an examiner for the Ph.D. thesis defense of <a href="https://www.linkedin.com/in/rim-sayegh/">Dr. Rim SAYEGH</a>, entitled "<a href= "">Adaptive and Trustworthy Computing Resource Orchestration in Vehicular Edge Computing</a>" at Paris-Saclay University (L2S Laboratory).</span>
 </div>
 
 
 <div class="news-item is-news">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-11:</span>
-<span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/abdelhak-heroucha-471451309/">Dr. Abdelhak HEROUCHA</a> on successfully defending his thesis, <em>End-to-End Quality of Experience (QoE)-Based Trustworthiness for Video Streaming Applications</em>, at UPEC!</span>
+<span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/abdelhak-heroucha-471451309/">Dr. Abdelhak HEROUCHA</a> on successfully defending his thesis, entitled "<a href= ""> End-to-End Quality of Experience (QoE)-Based Trustworthiness for Video Streaming Applications</a>", at UPEC!</span>
 </div>
 
   
