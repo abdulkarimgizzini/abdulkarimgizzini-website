@@ -75,7 +75,7 @@ redirect_from:
 
 <div class="news-legend">
 <span class="legend-pub">● Publications</span>
-<span class="legend-news">● News &amp; Career</span>
+<span class="legend-news">● News </span>
 </div>
 
 <div class="news-list">
