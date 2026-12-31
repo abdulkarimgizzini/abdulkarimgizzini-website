@@ -224,6 +224,19 @@ redirect_from:
 <span class="news-text">Joined <span class="news-highlight">ENSEA</span> as Postdoctoral Researcher and Teaching Assitant (ATER).</span>
 </div>
 
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2019-01:</span>
+<span class="news-text">Joined <span class="news-highlight">CY Cergy Paris University, ENSEA, ETIS UMR8051</span> as a PhD Student.</span>
+</div>
+
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
+<span class="news-date">2018-01:</span>
+<span class="news-text">Joined <span class="news-highlight">GEOspatial Artificial Intelligence (GEOAI)</span> as a Research Assistant.</span>
+</div>
 
 
 Biography
