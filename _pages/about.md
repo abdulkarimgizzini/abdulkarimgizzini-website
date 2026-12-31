@@ -106,7 +106,7 @@ html[data-theme="dark"] .news-item.is-news .news-highlight {
 <div class="news-item is-news">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
-<span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/eya-gourar/">Dr. Eya GOURAR</a> on successfully defending his thesis, entitled "<a href= ""> On the Next-Generation Waveforms for Integrated Sensing and Communications in the Presence of Hardware Impairments</a>", at IMT Nord Europe!</span>
+<span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/eya-gourar/">Dr. Eya GOURAR</a> on successfully defending her thesis, entitled "<a href= ""> On the Next-Generation Waveforms for Integrated Sensing and Communications in the Presence of Hardware Impairments</a>", at IMT Nord Europe!</span>
 </div>
 
   
