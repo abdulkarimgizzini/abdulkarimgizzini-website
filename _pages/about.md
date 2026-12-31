@@ -118,12 +118,28 @@ redirect_from:
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
 <span class="news-text"><a href="https://hal.science/hal-05573928/document">Impact of PA Nonlinearities on AFDM Sensing: A Matched Filtering Perspective</a> is accepted at IEEE ISAC 2026.</span>
+
+
+<div class="news-item is-news">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2026-09:</span>
+<span class="news-text">Appointed as <span class="news-highlight">Work-Study Program Coordinator (Responsable de l'alternance)</span> for the Computer Science Department at UPEC – IUT de Créteil-Vitry.</span>
+</div>
+
+
+
+
 </div>
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11569994">X-REFINE</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
 </div>
+
+
+
+
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
