@@ -239,16 +239,28 @@ html[data-theme="dark"] .news-item.is-news .news-highlight {
 <span class="news-date">2022-12:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">RNN Based Channel Estimation in Doubly Selective Environments</a> is published in <em>IEEE Transactions on Machine Learning in Communications and Networking</em>.</span>
 </div>
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-11:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10278783">Deep Learning Based Channel Estimation in High Mobility Communications Using Bi-RNN Networks</a> is accepted at IEEE ICC 2023.</span>
 </div>
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-05:</span>
 <span class="news-text"><a href="https://ieeexplore.ieee.org/document/10129990">Deep Neural Network Augmented Wireless Channel Estimation for Preamble-based OFDM PHY on Zynq System on Chip</a> is published in <em>IEEE Transactions on Very Large Scale Integration (VLSI) Systems</em>.</span>
 </div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-04:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9771810">Performance Comparison of IEEE 802.11p, 802.11bd-draft and a Unique-Word-based PHY in Doubly-Dispersive Channels</a> is accepted at IEEE WCNC 2022.</span>
+</div>
+
+
+
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-03:</span>
