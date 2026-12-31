@@ -235,7 +235,7 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
 <span class="news-date">2018-01:</span>
-<span class="news-text">Joined <span class="news-highlight">GEOspatial Artificial Intelligence (GEOAI)</span> as a Research Assistant.</span>
+<span class="news-text">Joined <span class="news-highlight">GEOspatial Artificial Intelligence (GEOAI) Group</span> as a Research Assistant.</span>
 </div>
 
 
