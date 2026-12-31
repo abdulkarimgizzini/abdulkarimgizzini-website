@@ -90,6 +90,7 @@ redirect_from:
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-11:</span>
 <span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/abdelhak-heroucha-471451309/">Abdelhak HEROUCHA</a> on successfully defending his thesis, <em>End-to-End Quality of Experience (QoE)-Based Trustworthiness for Video Streaming Applications</em>, at UPEC!</span>
+</div>
 
   
 <div class="news-item">
