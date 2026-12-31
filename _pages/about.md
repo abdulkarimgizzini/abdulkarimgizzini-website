@@ -246,6 +246,13 @@ html[data-theme="dark"] .news-item.is-news .news-highlight {
 <span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10278783">Deep Learning Based Channel Estimation in High Mobility Communications Using Bi-RNN Networks</a> is accepted at IEEE ICC 2023.</span>
 </div>
 
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-07:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9813719">A Survey on Deep Learning Based Channel Estimation in Doubly Dispersive Environments</a> is published in <em>IEEE Access</em>.</span>
+</div>
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-05:</span>
