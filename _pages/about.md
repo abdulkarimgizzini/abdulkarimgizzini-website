@@ -173,6 +173,58 @@ redirect_from:
 </div>
 
 
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/IMT.png" alt="IMT">
+<span class="news-date">2023-12:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10368353">XAI-CHEST</a> is published in <em>IEEE Transactions on Vehicular Technology</em>.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/IMT.png" alt="IMT">
+<span class="news-date">2023-11:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10557931">Trainable Noise Model as an Explainable Artificial Intelligence Evaluation Method: Application on Sobol for Remote Sensing Image Segmentation</a> is accepted at ECRS 2023.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/IMT.png" alt="IMT">
+<span class="news-date">2023-10:</span>
+<span class="news-text"><a href="https://arxiv.org/pdf/2310.01837">Extending CAM-based XAI methods for Remote Sensing Imagery Segmentation</a> is accepted at ECRS 2023.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/IMT.png" alt="IMT">
+<span class="news-date">2023-01:</span>
+<span class="news-text">Joined <span class="news-highlight">IMT Nord Europe</span> as Postdoctoral Researcher.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-12:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/11115091">RNN Based Channel Estimation in Doubly Selective Environments</a> is published in <em>IEEE Transactions on Machine Learning in Communications and Networking</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="IMT">
+<span class="news-date">2022-11:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/10278783">Deep Learning Based Channel Estimation in High Mobility Communications Using Bi-RNN Networks</a> is accepted at IEEE ICC 2023.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-05:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/document/10129990">Deep Neural Network Augmented Wireless Channel Estimation for Preamble-based OFDM PHY on Zynq System on Chip</a> is published in <em>IEEE Transactions on Very Large Scale Integration (VLSI) Systems</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-01:</span>
+<span class="news-text">Joined <span class="news-highlight">ENSEA</span> as Postdoctoral Researcher and Teaching Assitant (ATER).</span>
+</div>
+
+
 
 Biography
 ======
