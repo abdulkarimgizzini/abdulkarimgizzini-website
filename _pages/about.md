@@ -223,7 +223,7 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-03:</span>
-<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9743925"Low Complex Methods for Robust Channel Estimation in Doubly Dispersive Environments</a> is published in <em>IEEE Access.</em>.</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9743925">Low Complex Methods for Robust Channel Estimation in Doubly Dispersive Environments</a> is published in <em>IEEE Access.</em>.</span>
 </div>
 
 
@@ -245,14 +245,14 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
 <span class="news-date">2021-10:</span>
-<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9573486"CNN Aided Weighted Interpolation for Channel Estimation in Vehicular Communications</a> is published in <em>IEEE Transactions on Vehicular Technology.</em>.</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9573486">CNN Aided Weighted Interpolation for Channel Estimation in Vehicular Communications</a> is published in <em>IEEE Transactions on Vehicular Technology.</em>.</span>
 </div>
 
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
 <span class="news-date">2021-07:</span>
-<span class="news-text"><a href="https://jcis.sbrt.org.br/jcis/article/view/771"MUSA Grant-Free Access Framework and Blind Detection Receiver</a> is published in <em>Journal of Communication and Information Systems.</em>.</span>
+<span class="news-text"><a href="https://jcis.sbrt.org.br/jcis/article/view/771">MUSA Grant-Free Access Framework and Blind Detection Receiver</a> is published in <em>Journal of Communication and Information Systems.</em>.</span>
 </div>
 
 
@@ -274,7 +274,7 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
 <span class="news-date">2020-06:</span>
-<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9120030"Deep Learning Based Channel Estimation Schemes for IEEE 802.11p Standard</a> is published in <em>IEEE Access.</em>.</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9120030">Deep Learning Based Channel Estimation Schemes for IEEE 802.11p Standard</a> is published in <em>IEEE Access.</em>.</span>
 </div>
 
 
@@ -303,13 +303,13 @@ redirect_from:
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
 <span class="news-date">2018-09:</span>
-<span class="news-text"><a href="https://link.springer.com/article/10.1007/s11760-018-1363-0"Building shadow detection based on multi-thresholding segmentation</a> is published in <em>Signal, Image and Video Processing (SIVP).</em>.</span>
+<span class="news-text"><a href="https://link.springer.com/article/10.1007/s11760-018-1363-0">Building shadow detection based on multi-thresholding segmentation</a> is published in <em>Signal, Image and Video Processing (SIVP).</em>.</span>
 </div>
 
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
 <span class="news-date">2018-05:</span>
-<span class="news-text"><a href="https://www.mdpi.com/2075-5309/8/5/65"Autonomous Building Detection Using Edge Properties and Image Color Invariants</a> is published in <em>Buildings</em>.</span>
+<span class="news-text"><a href="https://www.mdpi.com/2075-5309/8/5/65">Autonomous Building Detection Using Edge Properties and Image Color Invariants</a> is published in <em>Buildings</em>.</span>
 </div>
 
 <div class="news-item">
