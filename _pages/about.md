@@ -85,8 +85,6 @@ redirect_from:
 <span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
 
-
-<div class="news-list">
 <div class="news-item is-news">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-12:</span>
@@ -94,7 +92,6 @@ redirect_from:
 </div>
 
 
-<div class="news-list">
 <div class="news-item is-news">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-11:</span>
