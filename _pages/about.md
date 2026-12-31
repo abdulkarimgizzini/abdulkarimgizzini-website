@@ -22,7 +22,7 @@ redirect_from:
   font-weight: 700;
 }
 .legend-news {
-  color: #e2c08d;
+  color: #9c6615;
   font-weight: 700;
 }
 .news-list {
@@ -66,11 +66,17 @@ redirect_from:
 }
 .news-item.is-news .news-text a,
 .news-item.is-news .news-highlight {
-  color: #e2c08d !important;
+  color: #9c6615 !important;
 }
 .news-text a:hover {
   text-decoration: underline;
 }
+
+html[data-theme="dark"] .legend-news,
+html[data-theme="dark"] .news-item.is-news .news-text a,
+html[data-theme="dark"] .news-item.is-news .news-highlight {
+  color: #e2c08d !important;
+}  
 </style>
 
 <div class="news-legend">
