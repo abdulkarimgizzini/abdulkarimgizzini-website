@@ -126,10 +126,6 @@ redirect_from:
 <span class="news-text">Appointed as <span class="news-highlight">Work-Study Program Coordinator (Responsable de l'alternance)</span> for the Computer Science Department at UPEC – IUT de Créteil-Vitry.</span>
 </div>
 
-
-
-
-</div>
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-06:</span>
