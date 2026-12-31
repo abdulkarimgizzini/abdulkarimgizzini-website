@@ -218,10 +218,70 @@ redirect_from:
 <span class="news-text"><a href="https://ieeexplore.ieee.org/document/10129990">Deep Neural Network Augmented Wireless Channel Estimation for Preamble-based OFDM PHY on Zynq System on Chip</a> is published in <em>IEEE Transactions on Very Large Scale Integration (VLSI) Systems</em>.</span>
 </div>
 
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
+<span class="news-date">2022-03:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9743925"Low Complex Methods for Robust Channel Estimation in Doubly Dispersive Environments</a> is published in <em>IEEE Access.</em>.</span>
+</div>
+
+
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/ENSEA.png" alt="ENSEA">
 <span class="news-date">2022-01:</span>
 <span class="news-text">Joined <span class="news-highlight">ENSEA</span> as Postdoctoral Researcher and Teaching Assitant (ATER).</span>
+</div>
+
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2021-12:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9685409">Temporal Averaging LSTM-based Channel Estimation Scheme for IEEE 802.11p Standard</a> is accepted at IEEE GLOBECOM 2021.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2021-10:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9573486"CNN Aided Weighted Interpolation for Channel Estimation in Vehicular Communications</a> is published in <em>IEEE Transactions on Vehicular Technology.</em>.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2021-07:</span>
+<span class="news-text"><a href="https://jcis.sbrt.org.br/jcis/article/view/771"MUSA Grant-Free Access Framework and Blind Detection Receiver</a> is published in <em>Journal of Communication and Information Systems.</em>.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2020-12:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9367412">Joint TRFI and Deep Learning for Vehicular Channel Estimation</a> is accepted at IEEE GLOBECOM 2020.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2020-11:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9128890">Adaptive Channel Estimation based on Deep Learning</a> is accepted at IEEE VTC-fall 2020.</span>
+</div>
+
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2020-06:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9120030"Deep Learning Based Channel Estimation Schemes for IEEE 802.11p Standard</a> is published in <em>IEEE Access.</em>.</span>
+</div>
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/CY.png" alt="CY">
+<span class="news-date">2020-05:</span>
+<span class="news-text"><a href="https://ieeexplore.ieee.org/abstract/document/9128890">Enhancing Least Square Channel Estimation Using Deep Learning</a> is accepted at IEEE VTC-spring 2020.</span>
 </div>
 
 <div class="news-item">
@@ -230,6 +290,33 @@ redirect_from:
 <span class="news-text">Joined <span class="news-highlight">CY Cergy Paris University, ENSEA, ETIS UMR8051</span> as a PhD Student.</span>
 </div>
 
+
+
+
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
+<span class="news-date">2018-11:</span>
+<span class="news-text"><a href="https://www.mdpi.com/2504-3900/2/7/359">Autonomous Vehicle Detection and Classification in High Resolution Satellite Imagery</a> is accepted at the International Arab Conference on Information Technology (ACIT) 2018.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
+<span class="news-date">2018-09:</span>
+<span class="news-text"><a href="https://link.springer.com/article/10.1007/s11760-018-1363-0"Building shadow detection based on multi-thresholding segmentation</a> is published in <em>Signal, Image and Video Processing (SIVP).</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
+<span class="news-date">2018-05:</span>
+<span class="news-text"><a href="https://www.mdpi.com/2075-5309/8/5/65"Autonomous Building Detection Using Edge Properties and Image Color Invariants</a> is published in <em>Buildings</em>.</span>
+</div>
+
+<div class="news-item">
+<img class="news-icon" src="{{ base_path }}/images/geoai.png" alt="GEOAI">
+<span class="news-date">2018-03:</span>
+<span class="news-text"><a href="https://www.mdpi.com/2504-3900/2/7/359">Post-War Building Damage Detection</a> is accepted at the International Electronic Conference on Remote Sensing 2018.</span>
+</div>
 
 
 <div class="news-item">
