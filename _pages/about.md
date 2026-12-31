@@ -84,6 +84,14 @@ redirect_from:
 <span class="news-date">2026-12:</span>
 <span class="news-text">Our special session <a href="https://lnkd.in/p/euWJ4ZfR">Architecting Trust: Reliable, Explainable, and Agentic AI for Next-Generation Networks</a> is accepted at IEEE ICMLCN 2027.</span>
 </div>
+
+<div class="news-list">
+<div class="news-item is-news">
+<img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
+<span class="news-date">2026-11:</span>
+<span class="news-text">Congratulations to our Ph.D. student <a href="https://www.linkedin.com/in/abdelhak-heroucha-471451309/">Abdelhak HEROUCHA</a> on successfully defending his thesis, <em>End-to-End Quality of Experience (QoE)-Based Trustworthiness for Video Streaming Applications</em>, at UPEC!</span>
+
+  
 <div class="news-item">
 <img class="news-icon" src="{{ base_path }}/images/upec.jpg" alt="UPEC">
 <span class="news-date">2026-09:</span>
